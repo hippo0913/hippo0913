@@ -4,7 +4,7 @@ Linux 终端重度用户，日常在 **Ubuntu / Zsh / Vim + Go / Python / K3s** 
 
 平时主要做两件事：一是折腾 **Google Antigravity（`agy` CLI）** 和 **Claude Code** 在真实业务仓库里的外围脚手架（Rules、Skills、Hooks、MCP、沙盒隔离与多会话并发护栏）；二是把 **Ubuntu 22.04 / 24.04 开发机与经典 Vim 9** 的配置整理成可复现、可回滚的脚本。
 
-> **技术博客（小河马的博客）**：[https://hippo0913.com/](https://hippo0913.com/)（7 语种 · 88 篇原创）  
+> **技术博客（小河马的博客）**：[https://hippo0913.com/](https://hippo0913.com/)（8 语种 · 88 篇原创）  
 > **RSS 订阅**：[atom.xml](https://hippo0913.com/atom.xml) · **学习资料导航**：[AI Agent 资源汇总](https://hippo0913.com/claude-code-resources/) · **关于我**：[About](https://hippo0913.com/about/)
 
 ---
@@ -16,7 +16,7 @@ Linux 终端重度用户，日常在 **Ubuntu / Zsh / Vim + Go / Python / K3s** 
 | **[`ubuntu-dev-workstation-kit`](https://github.com/hippo0913/ubuntu-dev-workstation-kit)** | Ubuntu 22.04 / 24.04 暗色毛玻璃工作站模块化套件，涵盖 GNOME Blur、fontconfig/Fcitx5、经典 Vim 9（`vimplus`）与 `tmux`/Qt5/Chrome | MIT · 支持 `--dry-run`、`--only` 单模块与 `--restore` 回滚 |
 | **[`agy-multi-session-kit`](https://github.com/hippo0913/agy-multi-session-kit)** | Google Antigravity（`agy` CLI）多会话并发套件：目录隔离启动器 `agyr`、Chrome MCP 标签归属护栏、物理键鼠租约锁与 6 色状态灯 | MIT · 纯 Python 标准库 + Zsh，零第三方依赖 |
 | **[`agent-harness-starter`](https://github.com/hippo0913/agent-harness-starter)** | 面向现有 Git 仓库的 Agent Harness 最小护栏模板：精简 `AGENTS.md`、JSON 任务清单、OS 沙箱、`PreToolUse`/`Stop` Hooks 与 SHA-256 防作弊脚本 | MIT · 零第三方依赖，`bootstrap.sh` 一键接入与回滚 |
-| **[`hippo0913.github.io`](https://github.com/hippo0913/hippo0913.github.io)** | 个人 7 语种技术博客源码仓库（Hexo 7.3 + Butterfly 5.5 + 内容校验、翻译同步与多平台分发流水线） | GitHub Actions 自动构建与巡检 |
+| **[`hippo0913.github.io`](https://github.com/hippo0913/hippo0913.github.io)** | 个人 8 语种技术博客源码仓库（Hexo 7.3 + Butterfly 5.5 + 内容校验、翻译同步与多平台分发流水线） | GitHub Actions 自动构建与巡检 |
 
 ---
 
